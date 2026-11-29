@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Поручения</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+
+    <main class="mainContainer">
+
+        <!-- Окно сообщений -->
+        <section class="messagesWindow" id="messagesWindow">
+
+        </section>
+
+
+        <!-- Панель создания поручения -->
+        <section class="messageCreator">
+
+            <!-- От кого -->
+            <select id="senderInput">
+
+                <option value="" selected disabled>От кого</option>
+
+                <option value="Мама">Мама</option>
+                <option value="Папа">Папа</option>
+
+            </select>
+
+
+            <!-- Причина -->
+            <select id="reasonInput">
+
+                <option value="" selected disabled>Причина</option>
+
+            </select>
+
+
+            <!-- Кому -->
+            <select id="recipientInput">
+
+                <option value="" selected disabled>Кому</option>
+
+                <option value="Иса">Иса</option>
+                <option value="Лейла">Лейла</option>
+
+            </select>
+
+
+            <!-- Отправка -->
+            <button id="sendButton">
+                Отправить
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
